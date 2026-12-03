@@ -1,5 +1,5 @@
 [Unit]
-Description=Poll plaramee1/blip for issues to triage every 5 minutes
+Description=Poll plaramee1/klaiven for issues to triage every 5 minutes
 
 [Timer]
 OnCalendar=*:0/5

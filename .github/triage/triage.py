@@ -45,7 +45,7 @@ MARK_DUPLICATES = "<!-- blip-triage:duplicates -->"
 MARK_MIRROR = "<!-- blip-triage:mirror "
 MARK_FIXED = "<!-- blip-triage:fixed -->"
 MISSING_TEXT = {
-    "version": "the **Blip version** (Settings → Updates shows it, e.g. `0.90 · cde0eda9`)",
+    "version": "the **Klaiven version** (Settings → Updates shows it, e.g. `0.90 · cde0eda9`)",
     "macos": "your **macOS version** and Mac model",
     "steps": "the **steps to reproduce** it — what you did, in order, and what happened",
 }
@@ -508,7 +508,7 @@ def fixed_plan(issue, comments, release, repo_labels, bot_login=None):
         return None
     tag = release["tag_name"]
     shipped = f"[{tag}]({release['html_url']})" if release.get("html_url") else f"**{tag}**"
-    get = " Blip updates itself (Settings → Updates)" + (", or download it from the release." if release.get("html_url") else ".")
+    get = " Klaiven updates itself (Settings → Updates)" + (", or download it from the release." if release.get("html_url") else ".")
     comment = (
         MARK_FIXED + f"\nFixed in {shipped}.{get} If it still happens on this version, "
         "reply here and we'll take another look."

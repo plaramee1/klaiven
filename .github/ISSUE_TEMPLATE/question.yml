@@ -1,5 +1,5 @@
 name: Question
-description: Ask how something in Blip works.
+description: Ask how something in Klaiven works.
 labels: ["question"]
 body:
   - type: textarea
@@ -11,5 +11,5 @@ body:
   - type: input
     id: version
     attributes:
-      label: Blip version
+      label: Klaiven version
       placeholder: e.g. 0.90
