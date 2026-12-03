@@ -30,7 +30,7 @@ class FakeGitHub(triage.GitHub):
         self.fx, self.writes = fx, writes
 
     def call(self, method, path, body=None, query=None):
-        fx, public = self.fx, self.repo == "plaramee1/blip"
+        fx, public = self.fx, self.repo == "plaramee1/klaiven"
         n = fx["issue"]["number"]
         if method != "GET" and not (method == "POST" and path == "/graphql"):
             self.writes.append((self.repo, method, path, body))
@@ -56,7 +56,7 @@ class FakeGitHub(triage.GitHub):
 
 def run(fx, entry=None, polls=1, allow_private=False):
     writes = []
-    gh = FakeGitHub("plaramee1/blip", fx, writes)
+    gh = FakeGitHub("plaramee1/klaiven", fx, writes)
     priv = FakeGitHub("plaramee1/brain-mac", fx, writes)
     entry = entry if entry is not None else {"mirrored": True, "mirror": fx["mirror"]}
     env = {"FIXED_ALLOW_PRIVATE": "1" if allow_private else "0"}
@@ -78,9 +78,9 @@ class FixedInRelease(unittest.TestCase):
         self.assertEqual(len(comments(writes)), 1)
         body = comments(writes)[0]
         self.assertIn(triage.MARK_FIXED, body)
-        self.assertIn("Fixed in [v0.100](https://github.com/plaramee1/blip/releases/tag/v0.100)", body)
-        self.assertIn(("plaramee1/blip", "POST", "/repos/plaramee1/blip/issues/140/labels", {"labels": ["fixed"]}), writes)
-        self.assertTrue(all(repo == "plaramee1/blip" for repo, *_ in writes), "never writes to the private repo")
+        self.assertIn("Fixed in [v0.100](https://github.com/plaramee1/klaiven/releases/tag/v0.100)", body)
+        self.assertIn(("plaramee1/klaiven", "POST", "/repos/plaramee1/klaiven/issues/140/labels", {"labels": ["fixed"]}), writes)
+        self.assertTrue(all(repo == "plaramee1/klaiven" for repo, *_ in writes), "never writes to the private repo")
         self.assertTrue(entry["fixed"])
 
     def test_shipped_is_idempotent_across_polls(self):

@@ -15,7 +15,7 @@ each reply from the author while `needs-info` is on), and applies the result:
 - searches open and closed issues for likely duplicates and lists up to three in
   a comment, once per issue; adds `duplicate` only for a certain match with an
   **open** issue (a closed match may be fixed, or this may be a regression);
-- for a bug missing the Blip version, macOS version or steps, adds `needs-info`
+- for a bug missing the Klaiven version, macOS version or steps, adds `needs-info`
   and asks for what is missing — once per issue, ever;
 - removes `needs-info` when the body or the author's comments supply it;
 - closes an issue (as not planned, labelled `wontfix`) only when it is
@@ -81,7 +81,7 @@ ollama pull gpt-oss:20b                    # if not already present
 
 # try it without changing anything, then turn it on
 set -a; . ~/.config/blip-triage/env; set +a
-python3 ~/.local/share/blip-triage/triage.py poll --repo plaramee1/blip --dry-run
+python3 ~/.local/share/blip-triage/triage.py poll --repo plaramee1/klaiven --dry-run
 systemctl --user daemon-reload
 systemctl --user enable --now blip-triage.timer
 

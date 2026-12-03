@@ -1,5 +1,5 @@
 name: Feature request
-description: Suggest something Blip should do.
+description: Suggest something Klaiven should do.
 labels: ["feature"]
 body:
   - type: markdown
@@ -20,5 +20,5 @@ body:
   - type: input
     id: version
     attributes:
-      label: Blip version
+      label: Klaiven version
       placeholder: e.g. 0.90

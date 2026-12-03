@@ -49,7 +49,7 @@
     "issue": {
       "number": 101,
       "title": "App freezes when I switch conversations",
-      "body": "### What happened?\n\nThe whole window freezes for about ten seconds whenever I switch to another conversation in the sidebar.\n\n### Steps to reproduce\n\n1. Open …\n\n### Blip version\n\nnot sure\n\n### macOS version and Mac\n\nmacOS 27.0 · MacBook Air M3",
+      "body": "### What happened?\n\nThe whole window freezes for about ten seconds whenever I switch to another conversation in the sidebar.\n\n### Steps to reproduce\n\n1. Open …\n\n### Klaiven version\n\nnot sure\n\n### macOS version and Mac\n\nmacOS 27.0 · MacBook Air M3",
       "state": "open",
       "author_association": "NONE",
       "user": {
